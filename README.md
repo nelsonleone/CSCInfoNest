@@ -15,7 +15,7 @@ This is the Departmental Student Information Board Website developed for CIT306 
 - Chukwuemeka Onyinyechi Mercy - 20221319305
 
 ## Website
-[https://csc-infonest-group5.vercel.app/](https://csc-infonest-group5.vercel.app/)
+[https://csc-info-nest.vercel.app/](https://csc-info-nest.vercel.app/)
 
 ## Technologies Used
 - **NextJs**: React Framework for building the frontend.
